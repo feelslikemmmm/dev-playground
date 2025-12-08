@@ -1,0 +1,8 @@
+# dev-playground
+
+프론트엔드 개발자로 일하면서 공부하고 실험한 코드를 모아 두는 곳입니다.
+개념마다 예제 코드와 정리 노트(README)를 함께 남깁니다.
+
+## JavaScript
+
+- [var·let·const와 호이스팅](./javascript/01-variables/)
