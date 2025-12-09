@@ -6,3 +6,4 @@
 ## JavaScript
 
 - [var·let·const와 호이스팅](./javascript/01-variables/)
+- [원시 타입과 참조 타입](./javascript/02-types/)
