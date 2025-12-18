@@ -8,3 +8,6 @@ string, number, bigint, boolean, undefined, null, symbol
 
 ## 함수 인자로 넘길 때
 원시 값은 복사본이 전달되고, 객체는 참조가 전달된다. 그래서 함수 안에서 객체를 수정하면 바깥 객체도 바뀐다.
+
+## 배열 판별
+`typeof []`는 `object`라서 배열인지 확인할 때는 `Array.isArray()`를 써야 한다.
