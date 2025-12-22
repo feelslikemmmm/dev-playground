@@ -8,3 +8,6 @@
 - [var·let·const와 호이스팅](./javascript/01-variables/)
 - [원시 타입과 참조 타입](./javascript/02-types/)
 - [암묵적 타입 변환과 동등 비교](./javascript/03-type-coercion/)
+- [렉시컬 스코프와 스코프 체인](./javascript/04-scope/)
+- [클로저로 private 상태 만들기](./javascript/05-closure/)
+- [this 바인딩 4가지 규칙](./javascript/06-this/)
