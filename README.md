@@ -14,6 +14,7 @@
 - [call·apply·bind 비교](./javascript/07-call-apply-bind/)
 - [프로토타입 체인](./javascript/08-prototype/)
 - [class 문법과 상속](./javascript/09-class/)
+- [getter·setter와 접근자 프로퍼티](./javascript/10-getter-setter/)
 
 ## TypeScript
 
