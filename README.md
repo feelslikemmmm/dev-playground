@@ -15,8 +15,17 @@
 - [프로토타입 체인](./javascript/08-prototype/)
 - [class 문법과 상속](./javascript/09-class/)
 - [getter·setter와 접근자 프로퍼티](./javascript/10-getter-setter/)
+- [map·filter·reduce 활용](./javascript/11-array-methods/)
+- [flatMap·some·every·find](./javascript/12-array-advanced/)
 
 ## TypeScript
 
 - [기본 타입과 타입 추론](./typescript/01-basic-types/)
 - [유니온·리터럴 타입](./typescript/02-union-literal/)
+- [interface와 type 비교](./typescript/03-interface-type/)
+
+## React
+
+- [Vite + React + TS 세팅](./react/)
+- [JSX와 렌더링](./react/src/02-jsx/)
+- [props와 children](./react/src/03-props/)
