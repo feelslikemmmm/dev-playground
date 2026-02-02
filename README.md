@@ -17,15 +17,22 @@
 - [getter·setter와 접근자 프로퍼티](./javascript/10-getter-setter/)
 - [map·filter·reduce 활용](./javascript/11-array-methods/)
 - [flatMap·some·every·find](./javascript/12-array-advanced/)
+- [Object.entries·fromEntries·assign](./javascript/13-object-methods/)
+- [구조 분해 할당](./javascript/14-destructuring/)
+- [스프레드와 나머지 매개변수](./javascript/15-spread-rest/)
+- [얕은 복사와 깊은 복사](./javascript/16-shallow-deep-copy/)
 
 ## TypeScript
 
 - [기본 타입과 타입 추론](./typescript/01-basic-types/)
 - [유니온·리터럴 타입](./typescript/02-union-literal/)
 - [interface와 type 비교](./typescript/03-interface-type/)
+- [함수 타입과 오버로드](./typescript/04-function-types/)
+- [옵셔널·readonly 프로퍼티](./typescript/05-optional-readonly/)
 
 ## React
 
 - [Vite + React + TS 세팅](./react/)
 - [JSX와 렌더링](./react/src/02-jsx/)
 - [props와 children](./react/src/03-props/)
+- [useState와 배치 업데이트](./react/src/04-state/)
