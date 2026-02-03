@@ -29,6 +29,7 @@
 - [interface와 type 비교](./typescript/03-interface-type/)
 - [함수 타입과 오버로드](./typescript/04-function-types/)
 - [옵셔널·readonly 프로퍼티](./typescript/05-optional-readonly/)
+- [enum 대신 as const](./typescript/06-enum-as-const/)
 
 ## React
 
