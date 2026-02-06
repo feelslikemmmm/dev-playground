@@ -21,6 +21,7 @@
 - [구조 분해 할당](./javascript/14-destructuring/)
 - [스프레드와 나머지 매개변수](./javascript/15-spread-rest/)
 - [얕은 복사와 깊은 복사](./javascript/16-shallow-deep-copy/)
+- [불변성과 Object.freeze](./javascript/17-immutability/)
 
 ## TypeScript
 
