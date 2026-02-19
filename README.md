@@ -22,6 +22,9 @@
 - [스프레드와 나머지 매개변수](./javascript/15-spread-rest/)
 - [얕은 복사와 깊은 복사](./javascript/16-shallow-deep-copy/)
 - [불변성과 Object.freeze](./javascript/17-immutability/)
+- [콜백과 콜백 지옥](./javascript/18-callback/)
+- [Promise 체이닝과 에러 처리](./javascript/19-promise/)
+- [Promise.all·allSettled·race·any](./javascript/20-promise-combinators/)
 
 ## TypeScript
 
@@ -31,6 +34,7 @@
 - [함수 타입과 오버로드](./typescript/04-function-types/)
 - [옵셔널·readonly 프로퍼티](./typescript/05-optional-readonly/)
 - [enum 대신 as const](./typescript/06-enum-as-const/)
+- [제네릭 기초](./typescript/07-generics/)
 
 ## React
 
