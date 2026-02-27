@@ -5,3 +5,6 @@
 - Web API / Node API: 타이머, 네트워크 등 비동기 작업 처리
 - 태스크 큐(매크로): setTimeout, setInterval, I/O
 - 마이크로태스크 큐: Promise, queueMicrotask, MutationObserver
+
+## 실행 순서
+동기 코드 → 마이크로태스크 전부 → 매크로태스크 1개 → 마이크로태스크 전부 → ...
