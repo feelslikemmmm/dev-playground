@@ -25,6 +25,8 @@
 - [콜백과 콜백 지옥](./javascript/18-callback/)
 - [Promise 체이닝과 에러 처리](./javascript/19-promise/)
 - [Promise.all·allSettled·race·any](./javascript/20-promise-combinators/)
+- [async/await와 try/catch](./javascript/21-async-await/)
+- [이벤트 루프와 태스크 큐](./javascript/22-event-loop/)
 
 ## TypeScript
 
@@ -35,6 +37,8 @@
 - [옵셔널·readonly 프로퍼티](./typescript/05-optional-readonly/)
 - [enum 대신 as const](./typescript/06-enum-as-const/)
 - [제네릭 기초](./typescript/07-generics/)
+- [제네릭 제약 조건](./typescript/08-generic-constraints/)
+- [keyof·typeof 연산자](./typescript/09-keyof-typeof/)
 
 ## React
 
@@ -42,3 +46,6 @@
 - [JSX와 렌더링](./react/src/02-jsx/)
 - [props와 children](./react/src/03-props/)
 - [useState와 배치 업데이트](./react/src/04-state/)
+- [useEffect 의존성과 클린업](./react/src/05-effect/)
+- [useRef와 DOM 접근](./react/src/06-ref/)
+- [리스트 렌더링과 key](./react/src/07-list-key/)
