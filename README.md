@@ -27,6 +27,7 @@
 - [Promise.all·allSettled·race·any](./javascript/20-promise-combinators/)
 - [async/await와 try/catch](./javascript/21-async-await/)
 - [이벤트 루프와 태스크 큐](./javascript/22-event-loop/)
+- [마이크로태스크와 실행 순서](./javascript/23-microtask/)
 
 ## TypeScript
 
