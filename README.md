@@ -28,6 +28,8 @@
 - [async/await와 try/catch](./javascript/21-async-await/)
 - [이벤트 루프와 태스크 큐](./javascript/22-event-loop/)
 - [마이크로태스크와 실행 순서](./javascript/23-microtask/)
+- [디바운스와 스로틀 직접 구현](./javascript/24-debounce-throttle/)
+- [제너레이터와 이터레이터](./javascript/25-generator/)
 
 ## TypeScript
 
@@ -40,6 +42,8 @@
 - [제네릭 기초](./typescript/07-generics/)
 - [제네릭 제약 조건](./typescript/08-generic-constraints/)
 - [keyof·typeof 연산자](./typescript/09-keyof-typeof/)
+- [인덱스 접근 타입](./typescript/10-indexed-access/)
+- [매핑된 타입](./typescript/11-mapped-types/)
 
 ## React
 
@@ -50,3 +54,4 @@
 - [useEffect 의존성과 클린업](./react/src/05-effect/)
 - [useRef와 DOM 접근](./react/src/06-ref/)
 - [리스트 렌더링과 key](./react/src/07-list-key/)
+- [제어·비제어 컴포넌트 폼](./react/src/08-form/)
