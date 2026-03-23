@@ -44,6 +44,7 @@
 - [keyof·typeof 연산자](./typescript/09-keyof-typeof/)
 - [인덱스 접근 타입](./typescript/10-indexed-access/)
 - [매핑된 타입](./typescript/11-mapped-types/)
+- [조건부 타입과 infer](./typescript/12-conditional-types/)
 
 ## React
 
