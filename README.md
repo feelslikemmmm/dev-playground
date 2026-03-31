@@ -30,6 +30,9 @@
 - [마이크로태스크와 실행 순서](./javascript/23-microtask/)
 - [디바운스와 스로틀 직접 구현](./javascript/24-debounce-throttle/)
 - [제너레이터와 이터레이터](./javascript/25-generator/)
+- [이터러블 프로토콜](./javascript/26-iterable/)
+- [Symbol 활용](./javascript/27-symbol/)
+- [Map·Set·WeakMap](./javascript/28-map-set/)
 
 ## TypeScript
 
@@ -56,3 +59,4 @@
 - [useRef와 DOM 접근](./react/src/06-ref/)
 - [리스트 렌더링과 key](./react/src/07-list-key/)
 - [제어·비제어 컴포넌트 폼](./react/src/08-form/)
+- [상태 끌어올리기](./react/src/09-lifting-state/)
