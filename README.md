@@ -33,6 +33,7 @@
 - [이터러블 프로토콜](./javascript/26-iterable/)
 - [Symbol 활용](./javascript/27-symbol/)
 - [Map·Set·WeakMap](./javascript/28-map-set/)
+- [ES 모듈과 CommonJS 차이](./javascript/29-module/)
 
 ## TypeScript
 
@@ -48,6 +49,8 @@
 - [인덱스 접근 타입](./typescript/10-indexed-access/)
 - [매핑된 타입](./typescript/11-mapped-types/)
 - [조건부 타입과 infer](./typescript/12-conditional-types/)
+- [Partial·Pick·Omit·Record](./typescript/13-utility-types/)
+- [ReturnType·Parameters·Awaited](./typescript/14-utility-advanced/)
 
 ## React
 
@@ -60,3 +63,4 @@
 - [리스트 렌더링과 key](./react/src/07-list-key/)
 - [제어·비제어 컴포넌트 폼](./react/src/08-form/)
 - [상태 끌어올리기](./react/src/09-lifting-state/)
+- [Context API](./react/src/10-context/)
