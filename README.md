@@ -34,6 +34,9 @@
 - [Symbol 활용](./javascript/27-symbol/)
 - [Map·Set·WeakMap](./javascript/28-map-set/)
 - [ES 모듈과 CommonJS 차이](./javascript/29-module/)
+- [커스텀 에러 클래스](./javascript/30-error-handling/)
+- [정규표현식 기초](./javascript/31-regex/)
+- [Date 다루기와 포맷팅](./javascript/32-date/)
 
 ## TypeScript
 
@@ -51,6 +54,7 @@
 - [조건부 타입과 infer](./typescript/12-conditional-types/)
 - [Partial·Pick·Omit·Record](./typescript/13-utility-types/)
 - [ReturnType·Parameters·Awaited](./typescript/14-utility-advanced/)
+- [타입 가드와 좁히기](./typescript/15-type-guard/)
 
 ## React
 
@@ -64,3 +68,4 @@
 - [제어·비제어 컴포넌트 폼](./react/src/08-form/)
 - [상태 끌어올리기](./react/src/09-lifting-state/)
 - [Context API](./react/src/10-context/)
+- [useReducer로 상태 로직 분리](./react/src/11-reducer/)
