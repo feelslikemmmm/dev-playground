@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+  <body>
+    <div id="outer" style="padding: 20px; background: #eee">
+      outer
+      <div id="inner" style="padding: 20px; background: #ccc">
+        inner
+        <button id="btn">click</button>
+      </div>
+    </div>
+    <script>
+      const log = (msg) => console.log(msg);
+      ['outer', 'inner', 'btn'].forEach((id) => {
+        const el = document.getElementById(id);
+        el.addEventListener('click', () => log(`버블링: ${id}`));
+        el.addEventListener('click', () => log(`캡처링: ${id}`), { capture: true });
+      });
+      // 버튼 클릭 시: 캡처링 outer → inner → btn → 버블링 btn → inner → outer
+    </script>
+  </body>
+</html>
