@@ -37,6 +37,7 @@
 - [커스텀 에러 클래스](./javascript/30-error-handling/)
 - [정규표현식 기초](./javascript/31-regex/)
 - [Date 다루기와 포맷팅](./javascript/32-date/)
+- [DOM 조작과 이벤트 위임](./javascript/33-dom/)
 
 ## TypeScript
 
