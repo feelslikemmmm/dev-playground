@@ -38,6 +38,8 @@
 - [정규표현식 기초](./javascript/31-regex/)
 - [Date 다루기와 포맷팅](./javascript/32-date/)
 - [DOM 조작과 이벤트 위임](./javascript/33-dom/)
+- [이벤트 버블링·캡처링](./javascript/34-event-bubbling/)
+- [fetch와 AbortController](./javascript/35-fetch/)
 
 ## TypeScript
 
@@ -56,6 +58,7 @@
 - [Partial·Pick·Omit·Record](./typescript/13-utility-types/)
 - [ReturnType·Parameters·Awaited](./typescript/14-utility-advanced/)
 - [타입 가드와 좁히기](./typescript/15-type-guard/)
+- [판별 유니온](./typescript/16-discriminated-union/)
 
 ## React
 
