@@ -40,6 +40,7 @@
 - [DOM 조작과 이벤트 위임](./javascript/33-dom/)
 - [이벤트 버블링·캡처링](./javascript/34-event-bubbling/)
 - [fetch와 AbortController](./javascript/35-fetch/)
+- [localStorage·sessionStorage·쿠키](./javascript/36-storage/)
 
 ## TypeScript
 
@@ -73,3 +74,4 @@
 - [상태 끌어올리기](./react/src/09-lifting-state/)
 - [Context API](./react/src/10-context/)
 - [useReducer로 상태 로직 분리](./react/src/11-reducer/)
+- [커스텀 훅 useDebounce](./react/src/12-custom-hooks/)
