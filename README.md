@@ -41,6 +41,8 @@
 - [이벤트 버블링·캡처링](./javascript/34-event-bubbling/)
 - [fetch와 AbortController](./javascript/35-fetch/)
 - [localStorage·sessionStorage·쿠키](./javascript/36-storage/)
+- [IntersectionObserver 무한 스크롤](./javascript/37-intersection-observer/)
+- [커링과 함수 합성](./javascript/38-currying/)
 
 ## TypeScript
 
@@ -76,3 +78,4 @@
 - [Context API](./react/src/10-context/)
 - [useReducer로 상태 로직 분리](./react/src/11-reducer/)
 - [커스텀 훅 useDebounce](./react/src/12-custom-hooks/)
+- [useIntersectionObserver 훅](./react/src/13-custom-hooks-2/)
