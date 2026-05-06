@@ -63,6 +63,7 @@
 - [타입 가드와 좁히기](./typescript/15-type-guard/)
 - [판별 유니온](./typescript/16-discriminated-union/)
 - [never로 완전성 검사](./typescript/17-never-exhaustive/)
+- [unknown과 any 차이](./typescript/18-unknown-any/)
 
 ## React
 
