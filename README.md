@@ -43,6 +43,7 @@
 - [localStorage·sessionStorage·쿠키](./javascript/36-storage/)
 - [IntersectionObserver 무한 스크롤](./javascript/37-intersection-observer/)
 - [커링과 함수 합성](./javascript/38-currying/)
+- [메모이제이션 구현](./javascript/39-memoization/)
 
 ## TypeScript
 
