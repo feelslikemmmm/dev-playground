@@ -44,6 +44,7 @@
 - [IntersectionObserver 무한 스크롤](./javascript/37-intersection-observer/)
 - [커링과 함수 합성](./javascript/38-currying/)
 - [메모이제이션 구현](./javascript/39-memoization/)
+- [옵저버·싱글톤 패턴](./javascript/40-design-patterns/)
 
 ## TypeScript
 
@@ -65,6 +66,8 @@
 - [판별 유니온](./typescript/16-discriminated-union/)
 - [never로 완전성 검사](./typescript/17-never-exhaustive/)
 - [unknown과 any 차이](./typescript/18-unknown-any/)
+- [템플릿 리터럴 타입](./typescript/19-template-literal/)
+- [satisfies 연산자](./typescript/20-satisfies/)
 
 ## React
 
@@ -81,3 +84,4 @@
 - [useReducer로 상태 로직 분리](./react/src/11-reducer/)
 - [커스텀 훅 useDebounce](./react/src/12-custom-hooks/)
 - [useIntersectionObserver 훅](./react/src/13-custom-hooks-2/)
+- [React.memo와 리렌더링](./react/src/14-memo/)
