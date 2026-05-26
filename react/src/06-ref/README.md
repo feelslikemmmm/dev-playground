@@ -6,3 +6,6 @@
 
 ## state와 차이
 `ref.current`를 바꿔도 리렌더되지 않는다. 화면에 보여야 하는 값은 state.
+
+## React 19
+함수 컴포넌트도 `ref`를 일반 prop으로 받을 수 있게 돼서 `forwardRef`가 필요 없어졌다.
