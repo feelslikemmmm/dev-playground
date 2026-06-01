@@ -9,3 +9,6 @@
 
 ## 원칙
 모를 때는 `unknown`. `any`는 마이그레이션 중이거나 정말 불가피할 때만.
+
+## noImplicitAny
+암묵적 any를 에러로 만든다. strict 모드에 포함.
