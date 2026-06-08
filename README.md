@@ -68,6 +68,8 @@
 - [unknown과 any 차이](./typescript/18-unknown-any/)
 - [템플릿 리터럴 타입](./typescript/19-template-literal/)
 - [satisfies 연산자](./typescript/20-satisfies/)
+- [선언 파일(.d.ts) 작성](./typescript/21-declaration/)
+- [tsconfig 주요 옵션 정리](./typescript/22-tsconfig/)
 
 ## React
 
@@ -85,3 +87,5 @@
 - [커스텀 훅 useDebounce](./react/src/12-custom-hooks/)
 - [useIntersectionObserver 훅](./react/src/13-custom-hooks-2/)
 - [React.memo와 리렌더링](./react/src/14-memo/)
+- [useMemo·useCallback](./react/src/15-usememo-usecallback/)
+- [lazy·Suspense 코드 분할](./react/src/16-lazy-suspense/)
