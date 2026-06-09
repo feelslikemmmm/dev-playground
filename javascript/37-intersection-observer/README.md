@@ -7,3 +7,6 @@ scroll 이벤트는 매우 자주 발생하고 `getBoundingClientRect` 같은 �
 - `root`: 기준 요소 (기본은 뷰포트)
 - `rootMargin`: 기준 영역 확장
 - `threshold`: 몇 % 보일 때 콜백할지
+
+## 정리
+더 이상 불러올 데이터가 없으면 `observer.disconnect()`.
