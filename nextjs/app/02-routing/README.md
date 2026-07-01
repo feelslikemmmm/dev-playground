@@ -1,0 +1,4 @@
+# 파일 기반 라우팅과 동적 라우트
+
+## 동적 세그먼트
+`[slug]` 폴더 → `params.slug`. Next 15부터 `params`, `searchParams`는 Promise라서 await해야 한다.
