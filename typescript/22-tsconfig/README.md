@@ -7,3 +7,6 @@
 
 ## moduleResolution
 Vite, Next.js 같은 번들러 환경에선 `Bundler`.
+
+## paths
+`@/components/...` 같은 별칭. 번들러 설정(vite alias)도 같이 맞춰야 한다.
