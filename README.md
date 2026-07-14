@@ -70,6 +70,11 @@
 - [satisfies 연산자](./typescript/20-satisfies/)
 - [선언 파일(.d.ts) 작성](./typescript/21-declaration/)
 - [tsconfig 주요 옵션 정리](./typescript/22-tsconfig/)
+- [API 응답 타입 설계](./typescript/23-api-types/)
+- [zod로 런타임 검증](./typescript/24-zod/)
+- [브랜디드 타입](./typescript/25-branded-types/)
+- [type-challenges 풀이](./typescript/26-type-challenges/)
+- [클래스와 접근 제한자](./typescript/27-class-types/)
 
 ## React
 
@@ -89,3 +94,13 @@
 - [React.memo와 리렌더링](./react/src/14-memo/)
 - [useMemo·useCallback](./react/src/15-usememo-usecallback/)
 - [lazy·Suspense 코드 분할](./react/src/16-lazy-suspense/)
+- [ErrorBoundary](./react/src/17-error-boundary/)
+- [Portal로 모달 구현](./react/src/18-portal/)
+- [React Router 레이아웃 라우팅](./react/src/19-router/)
+
+## Next.js
+
+- [Next.js App Router 세팅](./nextjs/)
+- [파일 기반 라우팅과 동적 라우트](./nextjs/app/02-routing/)
+- [layout과 template](./nextjs/app/03-layout/)
+- [서버 컴포넌트와 클라이언트 컴포넌트](./nextjs/app/04-server-component/)
