@@ -75,6 +75,7 @@
 - [브랜디드 타입](./typescript/25-branded-types/)
 - [type-challenges 풀이](./typescript/26-type-challenges/)
 - [클래스와 접근 제한자](./typescript/27-class-types/)
+- [데코레이터 기초](./typescript/28-decorators/)
 
 ## React
 
@@ -97,6 +98,7 @@
 - [ErrorBoundary](./react/src/17-error-boundary/)
 - [Portal로 모달 구현](./react/src/18-portal/)
 - [React Router 레이아웃 라우팅](./react/src/19-router/)
+- [Zustand 상태 관리](./react/src/20-zustand/)
 
 ## Next.js
 
@@ -104,3 +106,5 @@
 - [파일 기반 라우팅과 동적 라우트](./nextjs/app/02-routing/)
 - [layout과 template](./nextjs/app/03-layout/)
 - [서버 컴포넌트와 클라이언트 컴포넌트](./nextjs/app/04-server-component/)
+- [서버 컴포넌트 데이터 패칭](./nextjs/app/05-data-fetching/)
+- [fetch 캐싱과 revalidate](./nextjs/app/06-caching/)
