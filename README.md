@@ -99,6 +99,7 @@
 - [Portal로 모달 구현](./react/src/18-portal/)
 - [React Router 레이아웃 라우팅](./react/src/19-router/)
 - [Zustand 상태 관리](./react/src/20-zustand/)
+- [Zustand persist 미들웨어](./react/src/21-zustand-persist/)
 
 ## Next.js
 
@@ -108,3 +109,8 @@
 - [서버 컴포넌트와 클라이언트 컴포넌트](./nextjs/app/04-server-component/)
 - [서버 컴포넌트 데이터 패칭](./nextjs/app/05-data-fetching/)
 - [fetch 캐싱과 revalidate](./nextjs/app/06-caching/)
+
+## Node.js
+
+- [Express + TS 서버 세팅](./node/src/01-setup/)
+- [라우터 분리](./node/src/02-routing/)
