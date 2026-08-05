@@ -109,9 +109,11 @@
 - [서버 컴포넌트와 클라이언트 컴포넌트](./nextjs/app/04-server-component/)
 - [서버 컴포넌트 데이터 패칭](./nextjs/app/05-data-fetching/)
 - [fetch 캐싱과 revalidate](./nextjs/app/06-caching/)
+- [SSG와 ISR](./nextjs/app/07-ssg-isr/)
 
 ## Node.js
 
 - [Express + TS 서버 세팅](./node/src/01-setup/)
 - [라우터 분리](./node/src/02-routing/)
 - [미들웨어와 에러 핸들러](./node/src/03-middleware/)
+- [REST API CRUD](./node/src/04-rest-api/)
