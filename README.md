@@ -100,6 +100,7 @@
 - [React Router 레이아웃 라우팅](./react/src/19-router/)
 - [Zustand 상태 관리](./react/src/20-zustand/)
 - [Zustand persist 미들웨어](./react/src/21-zustand-persist/)
+- [TanStack Query 기초](./react/src/22-tanstack-query/)
 
 ## Next.js
 
@@ -110,6 +111,7 @@
 - [서버 컴포넌트 데이터 패칭](./nextjs/app/05-data-fetching/)
 - [fetch 캐싱과 revalidate](./nextjs/app/06-caching/)
 - [SSG와 ISR](./nextjs/app/07-ssg-isr/)
+- [loading·error·not-found](./nextjs/app/08-loading-error/)
 
 ## Node.js
 
