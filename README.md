@@ -101,6 +101,7 @@
 - [Zustand 상태 관리](./react/src/20-zustand/)
 - [Zustand persist 미들웨어](./react/src/21-zustand-persist/)
 - [TanStack Query 기초](./react/src/22-tanstack-query/)
+- [useMutation과 낙관적 업데이트](./react/src/23-query-mutation/)
 
 ## Next.js
 
@@ -119,3 +120,4 @@
 - [라우터 분리](./node/src/02-routing/)
 - [미들웨어와 에러 핸들러](./node/src/03-middleware/)
 - [REST API CRUD](./node/src/04-rest-api/)
+- [요청 검증](./node/src/05-validation/)
