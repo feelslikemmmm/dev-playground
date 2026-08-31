@@ -5,3 +5,6 @@
 
 ## 에러 미들웨어
 `(err, req, res, next)` 4개 인자. 맨 마지막에 등록해서 모든 에러를 한곳에서 처리한다.
+
+## async 에러
+Express 4에서는 async 핸들러의 reject가 에러 미들웨어로 가지 않아서 감싸야 한다 (Express 5는 자동).
