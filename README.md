@@ -102,6 +102,7 @@
 - [Zustand persist 미들웨어](./react/src/21-zustand-persist/)
 - [TanStack Query 기초](./react/src/22-tanstack-query/)
 - [useMutation과 낙관적 업데이트](./react/src/23-query-mutation/)
+- [useInfiniteQuery 무한 스크롤](./react/src/24-infinite-query/)
 
 ## Next.js
 
@@ -113,6 +114,8 @@
 - [fetch 캐싱과 revalidate](./nextjs/app/06-caching/)
 - [SSG와 ISR](./nextjs/app/07-ssg-isr/)
 - [loading·error·not-found](./nextjs/app/08-loading-error/)
+- [Route Handler로 API 만들기](./nextjs/app/09-route-handler/)
+- [Server Actions 폼 처리](./nextjs/app/10-server-actions/)
 
 ## Node.js
 
@@ -121,3 +124,5 @@
 - [미들웨어와 에러 핸들러](./node/src/03-middleware/)
 - [REST API CRUD](./node/src/04-rest-api/)
 - [요청 검증](./node/src/05-validation/)
+- [환경 변수 설정](./node/src/06-env-config/)
+- [DB 연결](./node/src/07-db-connect/)
