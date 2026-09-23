@@ -1,7 +1,7 @@
 # useMutation과 낙관적 업데이트
 
 ## useMutation
-생성·수정·삭제 요청. 성공 후 관련 쿼리를 `invalidateQueries`로 다시 불러온다다.
+생성·수정·삭제 요청. 성공 후 관련 쿼리를 `invalidateQueries`로 다시 불러온다.
 
 ## 낙관적 업데이트 순서
 1. `cancelQueries`로 진행 중인 요청 취소
