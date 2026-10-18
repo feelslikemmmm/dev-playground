@@ -103,6 +103,9 @@
 - [TanStack Query 기초](./react/src/22-tanstack-query/)
 - [useMutation과 낙관적 업데이트](./react/src/23-query-mutation/)
 - [useInfiniteQuery 무한 스크롤](./react/src/24-infinite-query/)
+- [styled-components 테마](./react/src/25-styled-components/)
+- [Tailwind CSS 적용](./react/src/26-tailwind/)
+- [컴파운드 컴포넌트 패턴](./react/src/27-compound-component/)
 
 ## Next.js
 
@@ -116,6 +119,12 @@
 - [loading·error·not-found](./nextjs/app/08-loading-error/)
 - [Route Handler로 API 만들기](./nextjs/app/09-route-handler/)
 - [Server Actions 폼 처리](./nextjs/app/10-server-actions/)
+- [Metadata API로 SEO](./nextjs/app/11-metadata/)
+- [next/image·next/font 최적화](./nextjs/app/12-image-font/)
+- [middleware로 인증 리다이렉트](./nextjs/app/13-middleware/)
+- [병렬 라우트와 인터셉트 라우트](./nextjs/app/14-parallel-routes/)
+- [스트리밍과 Suspense](./nextjs/app/15-streaming/)
+- [쿠키 기반 인증 흐름](./nextjs/app/16-auth/)
 
 ## Node.js
 
@@ -126,3 +135,9 @@
 - [요청 검증](./node/src/05-validation/)
 - [환경 변수 설정](./node/src/06-env-config/)
 - [DB 연결](./node/src/07-db-connect/)
+- [Prisma 모델과 마이그레이션](./node/src/08-orm/)
+- [관계 모델링](./node/src/09-relations/)
+- [JWT 인증](./node/src/10-auth-jwt/)
+- [비밀번호 해싱](./node/src/11-password/)
+- [리프레시 토큰](./node/src/12-refresh-token/)
+- [파일 업로드](./node/src/13-file-upload/)
