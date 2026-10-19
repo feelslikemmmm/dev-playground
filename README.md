@@ -106,6 +106,8 @@
 - [styled-components 테마](./react/src/25-styled-components/)
 - [Tailwind CSS 적용](./react/src/26-tailwind/)
 - [컴파운드 컴포넌트 패턴](./react/src/27-compound-component/)
+- [useTransition·useDeferredValue](./react/src/28-transition/)
+- [React 19 use·Actions](./react/src/29-react19/)
 
 ## Next.js
 
@@ -141,3 +143,4 @@
 - [비밀번호 해싱](./node/src/11-password/)
 - [리프레시 토큰](./node/src/12-refresh-token/)
 - [파일 업로드](./node/src/13-file-upload/)
+- [커서 기반 페이지네이션](./node/src/14-pagination/)
