@@ -1,7 +1,7 @@
 # enum 대신 as const
 
 ## as const
-값을 가장 좁은 리터럴 타입으로 고정하고고 readonly로 만든다.
+값을 가장 좁은 리터럴 타입으로 고정하고 readonly로 만든다.
 
 ## enum 대신 쓰는 이유
 - 번들 크기와 트리 셰이킹
