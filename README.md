@@ -127,6 +127,7 @@
 - [병렬 라우트와 인터셉트 라우트](./nextjs/app/14-parallel-routes/)
 - [스트리밍과 Suspense](./nextjs/app/15-streaming/)
 - [쿠키 기반 인증 흐름](./nextjs/app/16-auth/)
+- [다국어 라우팅](./nextjs/app/17-i18n/)
 
 ## Node.js
 
@@ -144,3 +145,5 @@
 - [리프레시 토큰](./node/src/12-refresh-token/)
 - [파일 업로드](./node/src/13-file-upload/)
 - [커서 기반 페이지네이션](./node/src/14-pagination/)
+- [요청 로깅](./node/src/15-logging/)
+- [CORS와 보안 헤더](./node/src/16-cors-security/)
