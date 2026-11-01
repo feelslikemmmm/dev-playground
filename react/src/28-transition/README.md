@@ -5,3 +5,6 @@
 
 ## useTransition
 상태 변경을 감싸서 "급하지 않음"으로 표시. `isPending`으로 로딩 표시.
+
+## useDeferredValue
+값을 받아서 지연된 버전을 돌려준다. 상태를 직접 바꿀 수 없는 경우(props로 받은 값)에 쓴다.
