@@ -108,6 +108,7 @@
 - [컴파운드 컴포넌트 패턴](./react/src/27-compound-component/)
 - [useTransition·useDeferredValue](./react/src/28-transition/)
 - [React 19 use·Actions](./react/src/29-react19/)
+- [React Testing Library 테스트](./react/src/30-testing/)
 
 ## Next.js
 
@@ -128,6 +129,7 @@
 - [스트리밍과 Suspense](./nextjs/app/15-streaming/)
 - [쿠키 기반 인증 흐름](./nextjs/app/16-auth/)
 - [다국어 라우팅](./nextjs/app/17-i18n/)
+- [환경 변수와 런타임](./nextjs/app/18-env/)
 
 ## Node.js
 
@@ -147,3 +149,4 @@
 - [커서 기반 페이지네이션](./node/src/14-pagination/)
 - [요청 로깅](./node/src/15-logging/)
 - [CORS와 보안 헤더](./node/src/16-cors-security/)
+- [요청 제한](./node/src/17-rate-limit/)
