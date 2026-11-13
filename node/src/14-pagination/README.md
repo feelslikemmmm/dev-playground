@@ -6,3 +6,6 @@
 
 ## limit + 1
 하나 더 가져와서 다음 페이지가 있는지 판단하면 count 쿼리를 따로 안 해도 된다.
+
+## 프론트와 연결
+응답의 `nextCursor`를 TanStack Query `getNextPageParam`에 그대로 쓴다.
