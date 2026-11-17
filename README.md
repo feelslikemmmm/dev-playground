@@ -130,6 +130,8 @@
 - [쿠키 기반 인증 흐름](./nextjs/app/16-auth/)
 - [다국어 라우팅](./nextjs/app/17-i18n/)
 - [환경 변수와 런타임](./nextjs/app/18-env/)
+- [TanStack Query SSR hydration](./nextjs/app/19-tanstack-query-ssr/)
+- [Vercel 배포와 빌드 분석](./nextjs/app/20-deploy/)
 
 ## Node.js
 
@@ -150,3 +152,5 @@
 - [요청 로깅](./node/src/15-logging/)
 - [CORS와 보안 헤더](./node/src/16-cors-security/)
 - [요청 제한](./node/src/17-rate-limit/)
+- [API 테스트](./node/src/18-testing/)
+- [WebSocket 실시간 통신](./node/src/19-websocket/)
